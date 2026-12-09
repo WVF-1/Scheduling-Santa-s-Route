@@ -1,0 +1,5 @@
+algorithm,elapsed_ms_per_run,route_checksum,distance_km
+Nearest neighbor — Rust,0.001042,6299,62867.635834
+Nearest neighbor — Python,0.037417,6299,62867.635834
+2-opt — Rust,0.001750,6299,62867.635834
+2-opt — Python,0.106283,6299,62867.635834
